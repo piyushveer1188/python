@@ -7,5 +7,5 @@ def main():
     print("Addition is :", sum)
 
 if __name__ == "__main__":
-    main() #stater
+    main() 
     
